@@ -1,5 +1,7 @@
 # The least number with m divisors
 
+Archived version: [doi:10.5281/zenodo.25810683](https://doi.org/10.5281/zenodo.25810683).
+
 Verification code for `A(m)`, the least positive integer with exactly `m` divisors (OEIS A005179), and for the
 structure of its optimal exponent vectors.
 
