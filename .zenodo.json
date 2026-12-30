@@ -1,0 +1,12 @@
+{
+  "title": "Smallest integers with a prescribed divisor count: optimal exponent vectors, jump points and peaks",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Python code (standard library only) for A(m), the least number with exactly m divisors, and its optimal exponent vectors, found by a branch and bound over signatures. It checks the multiplicative induction and the six jump points, the irreducible optimal vectors, the birth of composite factors such as 4, 6, 8, 9, 10, 15 and 12, and whether A(m) is a peak of the divisor function for m <= 300, for m = 2^k and for m = 3^k. Each claim is printed as PASS or FAIL.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["number of divisors", "highly composite numbers", "multiplicative partitions", "OEIS A005179"]
+}

@@ -1,0 +1,70 @@
+
+== Small values of A(m) and a brute force  (0.0 s)
+PASS  A(m) for 21 listed m (OEIS A005179)
+PASS  brute force: A(m) is the first n with d(n) = m, for the 36 values m <= 40 with A(m) <= 10^6   [[]]
+PASS  A(8) = 24, not 2*3*5 = 30
+
+== Peaks: A(2^k) and its neighbours  (2.0 s)
+PASS  2 <= k <= 18: A(2^k) is the product of the first k Fermi-Dirac primes and d(A(2^k) +- 1) <= 2^(k-1)   [[]]
+PASS  d(A(m) +- 1) != m for 3 <= m <= 300   [not excluded: []]
+
+== Peaks: prime m, A(p) = 2^(p-1)  (5.1 s)
+PASS  primes p <= 300 with A(p) a peak: [3, 5, 7, 11, 17, 23, 47, 83, 107, 179, 263]   [computed [3, 5, 7, 11, 17, 23, 47, 83, 107, 179, 263], undecided []]
+PASS  each of them satisfies 2^(d(p-1)-2) < p   [[]]
+PASS  apart from 3 and 17 each has (p-1)/2 prime   [[3, 17]]
+
+== Peaks: composite m  (13.4 s)
+PASS  every composite m <= 300 has A(m) a peak   [139 certified by the coprime criterion, 98 by factoring the neighbours, undecided []]
+PASS  the coprime criterion A(m) + 1 < H_r(m) certifies 139 of the 237 composite m <= 300   [139 of 237]
+
+== Peaks: m = 3^k (criterion A(3^k) + 1 < H_r(3^k))  (15.6 s)
+PASS  the criterion holds for every 1 <= k <= 400 (certified by a knapsack bound on d(n))   [not certified at []]
+PASS  k = 600: the product of the ceil(600 log2 3) primes after p_r is smaller than A(3^600)   [951 primes, log10 ratio 18.4]
+PASS  units for 3^30 agree with the branch and bound: sigma(3^30)   [(9, 9, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3)]
+
+== Multiplicative induction and jump points  (15.8 s)
+PASS  2 <= m <= 100000: the induction fails only at 10368 and 11520   [computed [10368, 11520]]
+PASS  jump point 10368: sigma = (9, 4, 3, 3, 2, 2, 2, 2, 2) and no single move from sigma(m/q) reaches it   [sigma (9, 4, 3, 3, 2, 2, 2, 2, 2)]
+PASS  jump point 11520: sigma = (8, 5, 3, 3, 2, 2, 2, 2, 2) and no single move from sigma(m/q) reaches it   [sigma (8, 5, 3, 3, 2, 2, 2, 2, 2)]
+PASS  jump point 138240: sigma = (9, 5, 4, 3, 2, 2, 2, 2, 2, 2, 2, 2) and no single move from sigma(m/q) reaches it   [sigma (9, 5, 4, 3, 2, 2, 2, 2, 2, 2, 2, 2)]
+PASS  jump point 9289728: sigma = (9, 7, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) and no single move from sigma(m/q) reaches it   [sigma (9, 7, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)]
+PASS  jump point 17694720: sigma = (10, 6, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) and no single move from sigma(m/q) reaches it   [sigma (10, 6, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)]
+PASS  jump point 46448640: sigma = (9, 7, 5, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) and no single move from sigma(m/q) reaches it   [sigma (9, 7, 5, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)]
+PASS  10368: from sigma(5184) = (6, 3, 3, 3, 2, 2, 2, 2, 2) the pair (6,3) is replaced by (9,4)
+PASS  ordinary m <= 5000: A(m) = A(m/q) p_Omega(m)^(q-1)   [[]]
+PASS  square-free m <= 20000 are ordinary   [[]]
+PASS  m <= 100000: no sigma(m/p) is longer than sigma(m)   [[]]
+PASS  odd m <= 100000: one move from sigma(m/q), q the least prime factor   [[]]
+PASS  sigma(3^120) contains the factor 27   [(27, 9, 9, 9, 3)]
+
+== Irreducible optimal vectors  (54.9 s)
+PASS  the listed set has 59 members
+PASS  recount up to 100000 agrees with the list   [computed [8, 72, 108, 162, 192, 243, 512, 1620, 5120, 7680, 10368, 11520, 15552, 23328, 38400, 51200, 55296, 57600, 64000, 76800, 86400, 96000]]
+PASS  each listed member in (100000, 10^7] is irreducible   [[]]
+PASS  the first factor is composite and lies in {4, 6, 8, 9, 10, 15}   [[4, 6, 8, 9, 10, 15]]
+PASS  sigma(2752512) = (8,7,4,3,2^12), the first listed one involving 7   [[2752512]]
+PASS  the members (10,5^a,3^b,2^c) and (15,5^a,3^b) beyond 10^6 all have length 11   [20 members]
+PASS  pi(2^(c/l(c))) = 2, 4, 4, 6, 11, 11 for c = 4, 6, 9, 8, 10, 15, and these are the lengths of first appearance in the list   [first lengths {4: 2, 6: 4, 9: 4, 8: 6, 10: 11, 15: 11}]
+
+== Birth of composite factors  (59.4 s)
+PASS  first sigma(2^k) beginning with 4: k = 3, length pi(2^2) = 2, irreducible   [length 2]
+PASS  first sigma(2^k) beginning with 8: k = 9, length pi(2^4) = 6, irreducible   [length 6]
+PASS  first sigma(3^k) beginning with 9: k = 5, length pi(2^3) = 4, irreducible   [length 4]
+PASS  first sigma(5^k) beginning with 25: k = 12, length pi(2^5) = 11, irreducible   [length 11]
+PASS  first sigma(7^k) beginning with 49: k = 32, length pi(2^7) = 31, irreducible   [length 31]
+PASS  first sigma(2^k) beginning with 16: k = 63, length pi(2^8) = 54, irreducible   [length 54]
+PASS  u = 2, r = 3: sigma(u r^L) = (r,...,r,u) for L < 4 = pi(2^3), and (ur, r^3) at L = 4, irreducible
+PASS  u = 2, r = 5: sigma(u r^L) = (r,...,r,u) for L < 11 = pi(2^5), and (ur, r^10) at L = 11, irreducible
+PASS  u = 3, r = 5: sigma(u r^L) = (r,...,r,u) for L < 11 = pi(2^5), and (ur, r^10) at L = 11, irreducible
+PASS  u = 2, r = 7: sigma(u r^L) = (r,...,r,u) for L < 31 = pi(2^7), and (ur, r^30) at L = 31, irreducible
+PASS  u = 3, r = 7: sigma(u r^L) = (r,...,r,u) for L < 31 = pi(2^7), and (ur, r^30) at L = 31, irreducible
+PASS  u = 5, r = 7: sigma(u r^L) = (r,...,r,u) for L < 31 = pi(2^7), and (ur, r^30) at L = 31, irreducible
+PASS  sigma(11*2*3^8) = (11,6,3^7), and sigma(11*2*3^7) ends with 2   [(11, 3, 3, 3, 3, 3, 3, 3, 2)]
+PASS  sigma(29*2*5^52) = (29,10,5^51) and sigma(29*3*5^52) = (29,15,5^51)
+
+== The factor 12  (59.7 s)
+PASS  sigma(2^30 3^4) = (12,6,4,4,3,3,2^23)   [(12, 6, 4, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)]
+PASS  sigma(2^29 3^3 7) = (12,7,4,4,3,3,2^23)
+PASS  in the family 2^a * 3 the factor 12 first leads at a = 53, length 46   [a = 53, length 46]
+
+50 checks, 50 passed, 0 failed, 60 s

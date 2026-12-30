@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Smallest integers with a prescribed divisor count: optimal exponent vectors, jump points and peaks"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mirzavaziri/divisor-count-minima"
+keywords:
+  - number of divisors
+  - highly composite numbers
+  - multiplicative partitions
+  - OEIS A005179
